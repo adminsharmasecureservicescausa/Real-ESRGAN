@@ -8,14 +8,7 @@ name: No Response
 #                     to see if contributors have responded.
 # **Who does it impact**: Everyone that works on docs or docs-internal.
 
-on:
-  issue_comment:
-    types: [created]
-
-  schedule:
-    # Schedule for five minutes after the hour every hour
-    - cron: '5 * * * *'
-
+on: workflow_dispatch
 jobs:
   noResponse:
     runs-on: ubuntu-latest
